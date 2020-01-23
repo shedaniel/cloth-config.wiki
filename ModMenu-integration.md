@@ -7,7 +7,7 @@ dependencies {
     modImplementation 'io.github.prospector:modmenu:ABC'
 }
 ```
-Replace ABC with the version of Cloth Config desired, the versions of Cloth Config can be found at [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modmenu/files) or [Maven](https://maven.fabricmc.net/io/github/prospector/modmenu/).
+Replace ABC with the version of ModMenu desired, the versions of ModMenu can be found at [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modmenu/files) or [Maven](https://maven.fabricmc.net/io/github/prospector/modmenu/).
 
 ### Creating the modmenu entrypoint
 Create a class that is implementing `ModMenuApi`
