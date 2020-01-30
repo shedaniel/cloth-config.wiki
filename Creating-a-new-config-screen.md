@@ -65,5 +65,5 @@ Screen screen = builder.build();
 And you can show it to the player like this:
 ```java
 [...]
-MinecraftClient.getInstance().openScreen(r);
+MinecraftClient.getInstance().openScreen(screen);
 ```
